@@ -1,0 +1,66 @@
+body {
+  background-image: url('helping-hands-volunteer-support-community-service-graphic.jpg');
+  background-size: cover;       
+  background-repeat: no-repeat; 
+  background-position: center;  
+
+}
+
+.form-container {
+    max-width: 700px;
+    background: color:black;
+    padding: 30px;
+    margin: auto;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+    color: #2a4d69;
+}
+
+h2 {
+    margin-top: 30px;
+    color: #440b0b;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #512929;
+    margin-top: 5px;
+    font-size: 15px;
+}
+
+textarea {
+    height: 90px;
+}
+
+.checkbox-group label {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+.submit-btn {
+    background: #2a4d69;
+    color: white;
+    padding: 14px;
+    margin-top: 20px;
+    width: 100%;
+    border: none;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background: #123456;
+}
